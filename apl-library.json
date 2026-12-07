@@ -1,0 +1,20 @@
+{
+  "name": "departure_server_pygame",
+  "package": "departure-server-pygame",
+  "version": "1.0.0",
+  "title": "مكتبة departure_server_pygame — مكتبة departure للغة APL للغة APL",
+  "description": "مكتبة departure للغة APL. كلمات عربية للغة APL تلف حزمة departure.",
+  "entry": "departure_server_pygame_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "departure-server-pygame"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "departure_server_pygame"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-departure_server_pygame"
+}
