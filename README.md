@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة departure_server_pygame للغة APL
 
 مكتبة departure للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `departure`.
